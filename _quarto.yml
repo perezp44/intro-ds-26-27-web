@@ -1,6 +1,14 @@
 project:
   type: website
   output-dir: docs
+  render:                 # instrucciones para asistentes y notas internas: no se publican
+    - "*.qmd"
+    - "*.md"
+    - "mas-cosas/*.Rmd"
+    - "!AGENTS.md"
+    - "!CLAUDE.md"
+    - "!STRUCTURE.md"
+    - "!README.md"
   resources:
     - "mas-cosas/cuestionario-inicial.Rmd" 
     - "guiones/"
