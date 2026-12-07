@@ -209,9 +209,13 @@ usethis::use_blank_slate()
 
 ## Entrega de trabajos
 
-Durante el curso, sobre todo las primeras semanas, os mandaré tareas, algunas para resolver en el aula y otras para resolver en casa. Estas tareas, generalmente, formarán parte de la evaluación continua. Abajo tenéis las instrucciones para la entrega de las tareas:
+Durante el curso, sobre todo las primeras semanas, os mandaré tareas, algunas para resolver en el aula y otras para resolver en casa. Estas tareas, generalmente, formarán parte de la evaluación continua. Este año se entregaron como tareas a través del Aula Virtual.
+
+::: {.content-hidden}
+Abajo tenéis las instrucciones para la entrega de las tareas:
 
 - [Intrucciones de entrega de las tareas de la evaluación continua](./mas-cosas/04_como-entregar-las-tareas-uploader.html){target="_blank"}
+:::
 
 <br><br>
 
@@ -222,9 +226,11 @@ Durante el curso, utilizaremos diversos materiales, puedes encontrarlos en la se
 
 <br>
 
-::: {.content-hidden}
 ## Instrucciones para el examen final
 
-- [Instrucciones](./mas-cosas/instrucciones_examen.qmd){target="_blank"} y un [ejemplo](./mas-cosas/ex_final_BigData_24-25_sin-soluciones-bones.html){target="_blank"} de cómo ha de quedar más o menos el documento .html con tus respuestas
+- [Cómo poner en marcha el "vigilante"](./mas-cosas/pasos_examen_web.html){target="_blank"}
+
+::: {.content-hidden}
+- [Instrucciones](./mas-cosas/instrucciones_examen.html){target="_blank"} y un [ejemplo](./mas-cosas/ejemplo_examen_final.html){target="_blank"} de cómo ha de quedar más o menos el documento .html con tus respuestas
 :::
 
