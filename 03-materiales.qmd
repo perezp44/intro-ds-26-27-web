@@ -138,6 +138,9 @@ file.remove(file_to_download)
 
 
 
+- [Algunos consejos para hacer los trabajos](./materiales/slides_11_trabajo-final.html){target="_blank"}
+
+
 - [Plantilla para los trabajos](./guiones/trabajo_BigData.zip){target="_blank"}
 
 
