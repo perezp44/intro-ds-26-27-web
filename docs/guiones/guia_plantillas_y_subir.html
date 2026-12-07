@@ -2242,6 +2242,23 @@ padding: 1em 1.2em 0.4em;
 font-size: 0.8em;
 white-space: nowrap;
 }
+
+
+.cambia {
+background-color: #fff176; 
+color: inherit;
+padding: 0 0.15em;
+border-radius: 3px;
+}
+
+.mail pre.parrafo {
+background-color: #ffffff;
+border: 1px solid #e0c9b5;
+border-radius: 4px;
+padding: 0.8em;
+font-size: 0.85em;
+white-space: pre-wrap; 
+}
 </style>
 </head>
 
@@ -2280,8 +2297,8 @@ white-space: nowrap;
   <li><a href="#crear-el-repo-en-github-y-subir-los-archivos" id="toc-crear-el-repo-en-github-y-subir-los-archivos" class="nav-link" data-scroll-target="#crear-el-repo-en-github-y-subir-los-archivos"><span class="header-section-number">6.2</span> Crear el repo en Github y subir los archivos</a></li>
   <li><a href="#que-se-vea-en-internet-github-pages" id="toc-que-se-vea-en-internet-github-pages" class="nav-link" data-scroll-target="#que-se-vea-en-internet-github-pages"><span class="header-section-number">6.3</span> Que se vea en internet: Github Pages</a></li>
   </ul></li>
-  <li><a href="#avisarme" id="toc-avisarme" class="nav-link" data-scroll-target="#avisarme"><span class="header-section-number">7</span> Avisarme</a></li>
-  <li><a href="#antes-de-pensar-en-otra-cosa" id="toc-antes-de-pensar-en-otra-cosa" class="nav-link" data-scroll-target="#antes-de-pensar-en-otra-cosa"><span class="header-section-number">8</span> Antes de pensar en otra cosa</a></li>
+  <li><a href="#comprobad-esta-lista-antes-de-entregar" id="toc-comprobad-esta-lista-antes-de-entregar" class="nav-link" data-scroll-target="#comprobad-esta-lista-antes-de-entregar"><span class="header-section-number">7</span> Comprobad esta lista antes de entregar</a></li>
+  <li><a href="#avisarme-por-mail" id="toc-avisarme-por-mail" class="nav-link" data-scroll-target="#avisarme-por-mail"><span class="header-section-number">8</span> Avisarme por mail</a></li>
   </ul>
 </nav>
 </div>
@@ -2316,20 +2333,20 @@ white-space: nowrap;
 <tr class="odd">
 <td><strong>Trabajo individual</strong></td>
 <td><code>trabajo_BigData</code></td>
-<td><code>https://tu-usuario.github.io/trabajo_BigData/</code></td>
+<td><code>https://<mark class="cambia">tu-usuario</mark>.github.io/trabajo_BigData/</code></td>
 </tr>
 <tr class="even">
 <td><strong>Trabajo en equipo</strong></td>
 <td><code>trabajo_BigData_equipo</code></td>
-<td><code>https://tu-usuario.github.io/trabajo_BigData_equipo/</code></td>
+<td><code>https://<mark class="cambia">tu-usuario</mark>.github.io/trabajo_BigData_equipo/</code></td>
 </tr>
 </tbody>
 </table>
 </div>
-<div class="callout callout-style-simple callout-note">
+<div class="callout callout-style-simple callout-note no-icon">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
-<i class="callout-icon"></i>
+<i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
 <p><code>tu-usuario</code> es vuestro usuario de Github: si tu usuario fuese <code>perezp99</code>, la web del trabajo individual estaría en <code>https://perezp99.github.io/trabajo_BigData/</code></p>
@@ -2338,10 +2355,10 @@ white-space: nowrap;
 </div>
 <p>La plantilla viene preparada para el trabajo en equipo (con 3 autores y unas slides).</p>
 <p>El capitán/capitana del equipo sube el trabajo en equipo a Github.</p>
-<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout callout-style-default callout-important no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
-<i class="callout-icon"></i>
+<i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
 Capitanes
@@ -2392,10 +2409,10 @@ Capitanes
 <li>en <code>trabajo.qmd</code>, dejad un solo autor.</li>
 </ul></li>
 </ol>
-<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
-<i class="callout-icon"></i>
+<i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
 Mientras trabajáis
@@ -2440,10 +2457,10 @@ Mientras trabajáis
 <li><p>En “Build and deployment”, <em>Source</em>: <em>Deploy from a branch</em>. <em>Branch</em>: <code>main</code> y la carpeta <strong><code>/docs</code></strong>. <em>Save</em>.</p></li>
 <li><p>En unos minutos la web estará en <code>https://tu-usuario.github.io/trabajo_BigData/</code> (o en <code>https://tu-usuario.github.io/trabajo_BigData_equipo/</code>)</p></li>
 </ol>
-<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout callout-style-default callout-warning no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
-<i class="callout-icon"></i>
+<i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
 La carpeta es /docs, no /(root)
@@ -2454,10 +2471,10 @@ La carpeta es /docs, no /(root)
 </div>
 </div>
 <p>Si después cambiáis algo: se cambia el <code>.qmd</code>, se hace otra vez el render y se vuelven a subir los archivos que hayan cambiado (sobre todo los de <code>docs/</code>).</p>
-<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
-<i class="callout-icon"></i>
+<i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
 Si queréis subir el trabajo a Github como los profesionales (opcional)
@@ -2467,10 +2484,10 @@ Si queréis subir el trabajo a Github como los profesionales (opcional)
 <div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Lo de arriba (subir los archivos desde la web de Github) es suficiente y es lo más seguro. Pero los que trabajan con datos no lo hacen así: usan <strong>Git</strong> desde RStudio. Si os apetece probarlo, aquí está cómo.</p>
-<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout callout-style-default callout-important no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
-<i class="callout-icon"></i>
+<i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
 Si os liáis: borrad el repo y volved a empezar
@@ -2480,10 +2497,10 @@ Si os liáis: borrad el repo y volved a empezar
 <p>Si algo no funciona, no intentéis arreglarlo: <strong>borrad el repo de Github</strong> (en el repo, <em>Settings</em> y, abajo del todo, <em>Delete this repository</em>) y subid la web <strong>desde la web de Github</strong>, como se explica arriba. No mezcléis las dos formas: o todo con Git o todo desde la web.</p>
 </div>
 </div>
-<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout callout-style-default callout-warning no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
-<i class="callout-icon"></i>
+<i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
 cuidado!!!
@@ -2530,22 +2547,8 @@ cuidado!!!
 </div>
 </section>
 </section>
-<section id="avisarme" class="level1" data-number="7">
-<h1 data-number="7"><span class="header-section-number">7</span> Avisarme</h1>
-<p><strong>Cuando la web esté en internet</strong> me tenéis que mandar un mail (en el trabajo en equipo, el capitán/capitana). El mail tiene que ser algo como:</p>
-<div class="mail">
-<p><strong>Asunto:</strong> BigData - trabajo - Nerea Pérez Martínez</p>
-<p>Hola Pedro,<br>
-soy Nerea Pérez Martínez. Ya está publicado mi trabajo individual.</p>
-<p>El título del trabajo es: …..<br>
-Mi usuario de Github es: nereaPM_99</p>
-<p>El párrafo para la web de la asignatura es:</p>
-<pre><code>- **Nerea Pérez Martínez** presentó el trabajo [Título del trabajo](https://nereaPM_99.github.io/trabajo_BigData/){target=&quot;_blank&quot;}. El repo del trabajo está [aquí](https://github.com/nereaPM_99/trabajo_BigData){target=&quot;_blank&quot;}.</code></pre>
-</div>
-<p>En el trabajo en equipo: los nombres de todos, “presentaron” y <code>trabajo_BigData_equipo</code> en los dos links.</p>
-</section>
-<section id="antes-de-pensar-en-otra-cosa" class="level1" data-number="8">
-<h1 data-number="8"><span class="header-section-number">8</span> Antes de pensar en otra cosa</h1>
+<section id="comprobad-esta-lista-antes-de-entregar" class="level1" data-number="7">
+<h1 data-number="7"><span class="header-section-number">7</span> Comprobad esta lista antes de entregar</h1>
 <p>Comprobad esta lista antes de entregar:</p>
 <div class="lista">
 <ul class="task-list">
@@ -2556,11 +2559,51 @@ Mi usuario de Github es: nereaPM_99</p>
 <li><label><input type="checkbox">El render de la web funciona sin errores</label></li>
 <li><label><input type="checkbox">El repo se llama exactamente <code>trabajo_BigData</code> (o <code>trabajo_BigData_equipo</code>) y es público</label></li>
 <li><label><input type="checkbox">Github Pages está activado con <code>main</code> y <code>/docs</code>, y la web se ve en internet</label></li>
-<li><label><input type="checkbox">Me habéis mandado el mail</label>
+<li><label><input type="checkbox">Me habéis mandado el mail (mira la siguiente sección)</label>
 <ul>
 <li><strong>IMPORTANTE!!</strong> en el mail tiene que aparecer 3 veces <strong><u>vuestro usuario de Github</u></strong>, concretamente en “Mi usuario de Github es:” y en los dos links</li>
 </ul></li>
 </ul>
+</div>
+</section>
+<section id="avisarme-por-mail" class="level1" data-number="8">
+<h1 data-number="8"><span class="header-section-number">8</span> Avisarme por mail</h1>
+<p><strong>Cuando la web esté en internet</strong> (y la hayáis visto online) me tenéis que mandar un mail. Hay dos mails distintos: uno para el trabajo individual (lo manda cada uno) y otro para el trabajo en equipo (lo manda solo el capitán/capitana).</p>
+<p>Copiad el mail que os toque y <strong>cambiad lo que está <span class="cambia">en amarillo</span></strong> por vuestros datos.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href>Trabajo individual</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href>Trabajo en equipo (lo manda el capitán/capitana)</a></li></ul>
+<div class="tab-content">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<div class="mail">
+<p><strong>Asunto:</strong> BigData - trabajo individual - <span class="cambia">Nerea Pérez Martínez</span></p>
+<p>Hola Pedro,<br>
+soy <span class="cambia">Nerea Pérez Martínez</span>. Ya está publicado mi trabajo individual.</p>
+<p>El título del trabajo es: <span class="cambia">…..</span><br>
+Mi usuario de Github es: <span class="cambia">nereaPM_99</span></p>
+<p>El párrafo para la web de la asignatura es:</p>
+<pre class="parrafo">- **<mark class="cambia">Nerea Pérez Martínez</mark>** presentó el trabajo [<mark class="cambia">Título del trabajo</mark>](https://<mark class="cambia">nereaPM_99</mark>.github.io/trabajo_BigData/){target=&quot;_blank&quot;}. El repo del trabajo está [aquí](https://github.com/<mark class="cambia">nereaPM_99</mark>/trabajo_BigData){target=&quot;_blank&quot;}.</pre>
+<p>El trabajo me ha salido super chulo!!!<br>
+Espero que te guste</p>
+<p>Un saludo</p>
+</div>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<div class="mail">
+<p><strong>Asunto:</strong> BigData - trabajo en equipo - <span class="cambia">Nerea Pérez Martínez, Pablo Gómez Ruiz y Lucía Sanz Ferrer</span></p>
+<p>Hola Pedro,<br>
+soy <span class="cambia">Nerea Pérez Martínez</span>, la capitana del equipo. Ya está publicado nuestro trabajo en equipo.</p>
+<p>Los miembros del equipo somos: <span class="cambia">Nerea Pérez Martínez, Pablo Gómez Ruiz y Lucía Sanz Ferrer</span><br>
+El título del trabajo es: <span class="cambia">…..</span><br>
+Mi usuario de Github es: <span class="cambia">nereaPM_99</span></p>
+<p>El párrafo para la web de la asignatura es:</p>
+<pre class="parrafo">- **<mark class="cambia">Nerea Pérez Martínez, Pablo Gómez Ruiz y Lucía Sanz Ferrer</mark>** presentaron el trabajo [<mark class="cambia">Título del trabajo</mark>](https://<mark class="cambia">nereaPM_99</mark>.github.io/trabajo_BigData_equipo/){target=&quot;_blank&quot;}. El repo del trabajo está [aquí](https://github.com/<mark class="cambia">nereaPM_99</mark>/trabajo_BigData_equipo){target=&quot;_blank&quot;}.</pre>
+<p>El trabajo nos ha salido super chulo!!!<br>
+Esperamos que te guste</p>
+<p>Un saludo</p>
+</div>
+<p>En el trabajo en equipo, fijaos en que dice “presentaron” (no “presentó”) y en que los dos links acaban en <code>trabajo_BigData_equipo</code>. El usuario de Github es el del capitán/capitana.</p>
+</div>
+</div>
 </div>
 </section>
 
